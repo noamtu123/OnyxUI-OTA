@@ -1,11 +1,10 @@
-## OnyxUI 1.2
+## OnyxUI 1.3
 
-- Boot animation: fixed the yellow splashes over the dark background.
-- OnyxUI Updater: new launcher icon, with a monochrome layer for themed icons.
-- OnyxUI Updater: says "no updates published yet" instead of an error when nothing has been released, and gives plain messages for connection, network and GitHub problems.
-- OnyxUI Updater: downloads now go to Download/OnyxUI. A download started in Download/EliteUI is still finished and installed from there.
-- OnyxUI settings: the top page is regrouped into Performance, Display and sound, System, Monitoring, Kernel, and About and updates, with an entry that opens OnyxUI Updater.
-- OnyxUI settings: new icon in Settings, and a new Kernel icon.
-- OnyxUI settings: FloppyKernel tweaks shows up again on Floppy kernels.
-- OnyxUI settings: removed "Force peak refresh rate", which did the same as Display and sound > Minimum refresh rate.
-- Clearer, consistent wording on every OnyxUI settings page, in every language. Your saved settings are kept.
+- Camera: tapping More no longer closes the camera. All modes and Edit open again.
+- Power menu: the Recovery button has a new icon in the stock style.
+- OnyxUI Updater is now a system app named io.onyxui.updater. It installs updates without root: it prepares the install and reboots to recovery by itself. KernelSU is only used as a fallback.
+- OnyxUI Updater: after failed checks it waits at most one hour before checking again.
+- OnyxUI Updater: support for smaller incremental updates. Starting with this version, later releases can be installed as an incremental update when one is published. If an incremental update fails, the full update is offered.
+- Memory: more apps stay cached in the background before the system closes them.
+- OnyxUI settings: Block thermal throttling shows as on only when it is really on.
+- This update is a full package. Install it from OnyxUI Updater as usual.

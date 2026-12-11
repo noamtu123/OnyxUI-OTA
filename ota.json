@@ -1,40 +1,61 @@
 {
   "name": "OnyxUI",
-  "version": "1.2",
-  "tag": "v1.2",
-  "zip": "OnyxUI-1.2-o1s.zip",
-  "size": 6418979701,
-  "changelog": "## OnyxUI 1.2\n\n- Boot animation: fixed the yellow splashes over the dark background.\n- OnyxUI Updater: new launcher icon, with a monochrome layer for themed icons.\n- OnyxUI Updater: says \"no updates published yet\" instead of an error when nothing has been released, and gives plain messages for connection, network and GitHub problems.\n- OnyxUI Updater: downloads now go to Download/OnyxUI. A download started in Download/EliteUI is still finished and installed from there.\n- OnyxUI settings: the top page is regrouped into Performance, Display and sound, System, Monitoring, Kernel, and About and updates, with an entry that opens OnyxUI Updater.\n- OnyxUI settings: new icon in Settings, and a new Kernel icon.\n- OnyxUI settings: FloppyKernel tweaks shows up again on Floppy kernels.\n- OnyxUI settings: removed \"Force peak refresh rate\", which did the same as Display and sound > Minimum refresh rate.\n- Clearer, consistent wording on every OnyxUI settings page, in every language. Your saved settings are kept.\n",
+  "version": "1.3",
+  "tag": "v1.3",
+  "zip": "OnyxUI-1.3-o1s.zip",
+  "size": 6418946141,
+  "changelog": "## OnyxUI 1.3\n\n- Camera: tapping More no longer closes the camera. All modes and Edit open again.\n- Power menu: the Recovery button has a new icon in the stock style.\n- OnyxUI Updater is now a system app named io.onyxui.updater. It installs updates without root: it prepares the install and reboots to recovery by itself. KernelSU is only used as a fallback.\n- OnyxUI Updater: after failed checks it waits at most one hour before checking again.\n- OnyxUI Updater: support for smaller incremental updates. Starting with this version, later releases can be installed as an incremental update when one is published. If an incremental update fails, the full update is offered.\n- Memory: more apps stay cached in the background before the system closes them.\n- OnyxUI settings: Block thermal throttling shows as on only when it is really on.\n- This update is a full package. Install it from OnyxUI Updater as usual.\n",
   "date": "2026-12-11",
   "parts": [
     {
-      "name": "OnyxUI-1.2-o1s.zip.part001",
+      "name": "OnyxUI-1.3-o1s.zip.part001",
       "offset": 0,
       "size": 1992294400,
-      "sha256": "61530f4938cc788058f5c9d132e0e20a5e964c4c6a47094d6335c78d2bbb4ec0",
-      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.2/OnyxUI-1.2-o1s.zip.part001"
+      "sha256": "fc2c0e7995642ed30dff0b88f480da5ba300d9308fab172610338cbd96c78535",
+      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.3/OnyxUI-1.3-o1s.zip.part001"
     },
     {
-      "name": "OnyxUI-1.2-o1s.zip.part002",
+      "name": "OnyxUI-1.3-o1s.zip.part002",
       "offset": 1992294400,
       "size": 1992294400,
-      "sha256": "954ca4536907924a1a2445fd1145275cfb1356f4addae3cf11a67171de681560",
-      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.2/OnyxUI-1.2-o1s.zip.part002"
+      "sha256": "ab6dc365a5156ce640dc4c6091e879e3a3ef32f09a3acd2f904c646103a93172",
+      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.3/OnyxUI-1.3-o1s.zip.part002"
     },
     {
-      "name": "OnyxUI-1.2-o1s.zip.part003",
+      "name": "OnyxUI-1.3-o1s.zip.part003",
       "offset": 3984588800,
       "size": 1992294400,
-      "sha256": "e192bce529e227bddea503676d04c7999433366b41f0551c058edbcc6db8497f",
-      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.2/OnyxUI-1.2-o1s.zip.part003"
+      "sha256": "fdbe902c0bd4493c62d6cc717b202dc8abd2e5d246cf568f535ad09e51857645",
+      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.3/OnyxUI-1.3-o1s.zip.part003"
     },
     {
-      "name": "OnyxUI-1.2-o1s.zip.part004",
+      "name": "OnyxUI-1.3-o1s.zip.part004",
       "offset": 5976883200,
-      "size": 442096501,
-      "sha256": "96ee5c31b4ec275c364f6e46b90853062ecb342d2cf7e9a7a649d76e692514da",
-      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.2/OnyxUI-1.2-o1s.zip.part004"
+      "size": 442062941,
+      "sha256": "346fa4757c16ec1ca0a8499ec764f53f1b17d04377868579a03642f6a63552ab",
+      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.3/OnyxUI-1.3-o1s.zip.part004"
     }
   ],
-  "sha256": "0dcc27cfdf503146423348cc8d323c711a82c5f32273f36113b6d126abe19beb"
+  "sha256": "6ec275f65917c14bc9f520a205bafe37c127c90c527dee714ff9c156564f5474",
+  "incrementals": [
+    {
+      "from": "1.2",
+      "zip": "OnyxUI-1.2-to-1.3.zip",
+      "size": 28512391,
+      "sha256": "6d3c2b65d92e9db360d0c05e196cc87e521df056d67275f356b7b22982aeb95a",
+      "parts": [
+        {
+          "name": "OnyxUI-1.2-to-1.3.zip.part001",
+          "offset": 0,
+          "size": 28512391,
+          "sha256": "6d3c2b65d92e9db360d0c05e196cc87e521df056d67275f356b7b22982aeb95a",
+          "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.3/OnyxUI-1.2-to-1.3.zip.part001"
+        }
+      ],
+      "source": {
+        "bytes": 7588220928,
+        "sha256": "269dcb24c4fe677c666cbcb02717898881fc2cb30cdc7fa4389eaa24c711c690"
+      }
+    }
+  ]
 }
