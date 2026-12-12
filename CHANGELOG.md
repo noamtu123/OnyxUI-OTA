@@ -1,10 +1,9 @@
-## OnyxUI 1.3
+## OnyxUI 1.4
 
-- Camera: tapping More no longer closes the camera. All modes and Edit open again.
-- Power menu: the Recovery button has a new icon in the stock style.
-- OnyxUI Updater is now a system app named io.onyxui.updater. It installs updates without root: it prepares the install and reboots to recovery by itself. KernelSU is only used as a fallback.
-- OnyxUI Updater: after failed checks it waits at most one hour before checking again.
-- OnyxUI Updater: support for smaller incremental updates. Starting with this version, later releases can be installed as an incremental update when one is published. If an incremental update fails, the full update is offered.
-- Memory: more apps stay cached in the background before the system closes them.
-- OnyxUI settings: Block thermal throttling shows as on only when it is really on.
-- This update is a full package. Install it from OnyxUI Updater as usual.
+- Privacy: private by default, with no switch. Samsung's diagnostic data stays off, Play Protect no longer uploads apps installed from outside Play, Samsung's crash analysis (IAFT) no longer runs, and analytics and crash-report hosts (Samsung Analytics, Firebase, Crashlytics, Microsoft) are blocked. The old Privacy mode setting is gone. Details: docs/privacy.md.
+- Gemini: the Google app, "Hey Google" and Circle to Search are back.
+- Samsung Calendar and Calculator are back as normal apps you can uninstall or update from the Galaxy Store.
+- Audio Eraser is back in Gallery and Video Editor.
+- Kernel: Floppy 2.0.0 build #277 fixes the lags and the display that stopped working after some time.
+- Battery: on mobile data the system no longer checks a missing network optimizer twice a second.
+- This update is offered as a small incremental update for phones on 1.3, and as a full package.
