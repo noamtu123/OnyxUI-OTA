@@ -1,60 +1,60 @@
 {
   "name": "OnyxUI",
-  "version": "1.4",
-  "tag": "v1.4",
-  "zip": "OnyxUI-1.4-o1s.zip",
-  "size": 6608255090,
-  "changelog": "## OnyxUI 1.4\n\n- Privacy: private by default, with no switch. Samsung's diagnostic data stays off, Play Protect no longer uploads apps installed from outside Play, Samsung's crash analysis (IAFT) no longer runs, and analytics and crash-report hosts (Samsung Analytics, Firebase, Crashlytics, Microsoft) are blocked. The old Privacy mode setting is gone. Details: docs/privacy.md.\n- Gemini: the Google app, \"Hey Google\" and Circle to Search are back.\n- Samsung Calendar and Calculator are back as normal apps you can uninstall or update from the Galaxy Store.\n- Audio Eraser is back in Gallery and Video Editor.\n- Kernel: Floppy 2.0.0 build #277 fixes the lags and the display that stopped working after some time.\n- Battery: on mobile data the system no longer checks a missing network optimizer twice a second.\n- This update is offered as a small incremental update for phones on 1.3, and as a full package.\n",
-  "date": "2026-12-12",
+  "version": "1.5",
+  "tag": "v1.5",
+  "zip": "OnyxUI-1.5-o1s.zip",
+  "size": 6614694525,
+  "changelog": "## OnyxUI 1.5\n\n- OnyxUI settings are rebuilt: clearer Display, Core modes, Interface and Extra settings pages, per-app modes that switch on while an app is open, and a restart menu on every page. App manager and the FloppyKernel tweaks page are gone.\n- Audio focus: choose per app whether it pauses, gets quieter or keeps playing when another app starts, and whether it may interrupt others.\n- Boot animation: pick OnyxUI, Liquid or Light trace, or import your own bootanimation.zip.\n- Power menu: Soft restart, Download mode and Fastboot are added, and Medical info and Emergency are gone. Lockdown is off until you turn on Samsung's own \"Show Lockdown option\".\n- Gestures: three-finger screenshot, chop twice for the flashlight, Side key flashlight with the screen off, and brightness from the status bar. All are off by default.\n- Fingerprint unlock no longer waits for the light sensor, which kept the screen black for up to a second after the phone had slept.\n- Gaming mode also raises the touch sampling rate and turns on Samsung's Touch sensitivity.\n- Samsung's settings: Screen resolution lists only HD+ and FHD+ and works, and Allowed networks for apps can block an app completely.\n- Lock screen: the charging text shows power and battery temperature. Extra settings has finer media volume steps.\n- Kernel: Floppy 2.0.0 build #300. A camera sensor hang no longer crashes the phone, and a graphics power fix should stop System UI crashes.\n- Hiding: Play Integrity Fix, the keybox spoof and Hide My Applist are removed. Hiding developer options, USB debugging and custom ROM details from apps stays, in Extra settings.\n- This update is offered as a small incremental update for phones on 1.4, and as a full package.\n",
+  "date": "2026-12-17",
   "parts": [
     {
-      "name": "OnyxUI-1.4-o1s.zip.part001",
+      "name": "OnyxUI-1.5-o1s.zip.part001",
       "offset": 0,
       "size": 1992294400,
-      "sha256": "02465433bd098650372c73cd9b445853ba52cb81fe44aaf274c3f462948dff93",
-      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.4/OnyxUI-1.4-o1s.zip.part001"
+      "sha256": "1e8d17ced6c6f3c9811e6a8daa63a8b48a97dd3880096daab2c6c34bccf0ddd7",
+      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.5/OnyxUI-1.5-o1s.zip.part001"
     },
     {
-      "name": "OnyxUI-1.4-o1s.zip.part002",
+      "name": "OnyxUI-1.5-o1s.zip.part002",
       "offset": 1992294400,
       "size": 1992294400,
-      "sha256": "e062432b73566e7a5875bd054fa685c3f9c70b93f3230b8988595afd35359372",
-      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.4/OnyxUI-1.4-o1s.zip.part002"
+      "sha256": "0e9031af4de3b5c706ae10d51ec0b79c1f86ace1e947126beb416878d97aac78",
+      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.5/OnyxUI-1.5-o1s.zip.part002"
     },
     {
-      "name": "OnyxUI-1.4-o1s.zip.part003",
+      "name": "OnyxUI-1.5-o1s.zip.part003",
       "offset": 3984588800,
       "size": 1992294400,
-      "sha256": "0f82f8df6fda110990ca5a5f1184fc7b6af83cf03ef458d14345bf5fef09079c",
-      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.4/OnyxUI-1.4-o1s.zip.part003"
+      "sha256": "5ee76b682cf95c6aadaf53551121ff96e47070b31c83993f121774d84780a2a3",
+      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.5/OnyxUI-1.5-o1s.zip.part003"
     },
     {
-      "name": "OnyxUI-1.4-o1s.zip.part004",
+      "name": "OnyxUI-1.5-o1s.zip.part004",
       "offset": 5976883200,
-      "size": 631371890,
-      "sha256": "db0992ad423e19053aa1b23e73d1761c2c9aa91c202cfc204474147f4a77a021",
-      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.4/OnyxUI-1.4-o1s.zip.part004"
+      "size": 637811325,
+      "sha256": "caf5168bad0b1aa3dd229f406aceeb435535e35285c4e7038adcbf2b6e2489dd",
+      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.5/OnyxUI-1.5-o1s.zip.part004"
     }
   ],
-  "sha256": "668f2acc88be670e31e2e546c500fa67f8aebcbfcf8ec823845cf699e5148617",
+  "sha256": "9e71c211625008392026ffd1ea5828942dcbe786e97e2f2074141dad26e7b656",
   "incrementals": [
     {
-      "from": "1.3",
-      "zip": "OnyxUI-1.3-to-1.4.zip",
-      "size": 253060085,
-      "sha256": "fb8bc0e85db440a10a2e212f12c918973cdca33b2bfecc5acbe268f8d988aa88",
+      "from": "1.4",
+      "zip": "OnyxUI-1.4-to-1.5.zip",
+      "size": 144438192,
+      "sha256": "1e701854223cedeb3710213a0dc7e972baa9d04cb954bc55503acbbae887eded",
       "parts": [
         {
-          "name": "OnyxUI-1.3-to-1.4.zip.part001",
+          "name": "OnyxUI-1.4-to-1.5.zip.part001",
           "offset": 0,
-          "size": 253060085,
-          "sha256": "fb8bc0e85db440a10a2e212f12c918973cdca33b2bfecc5acbe268f8d988aa88",
-          "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.4/OnyxUI-1.3-to-1.4.zip.part001"
+          "size": 144438192,
+          "sha256": "1e701854223cedeb3710213a0dc7e972baa9d04cb954bc55503acbbae887eded",
+          "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.5/OnyxUI-1.4-to-1.5.zip.part001"
         }
       ],
       "source": {
-        "bytes": 7823101952,
-        "sha256": "8c3367dbe251fdff8a0329ba5cc3275fb349cabbcbafad74933f8fba198ff9e0"
+        "bytes": 7829393408,
+        "sha256": "1d8e1a1d81fe1bb9f989b2b4e639a1b94a66bc19952b5568250b929b035f9173"
       }
     }
   ]
