@@ -1,14 +1,16 @@
-## OnyxUI 1.5
+## OnyxUI 1.6
 
-- OnyxUI settings are rebuilt: clearer Display, Core modes, Interface and Extra settings pages, per-app modes that switch on while an app is open, and a restart menu on every page. App manager and the FloppyKernel tweaks page are gone.
-- Audio focus: choose per app whether it pauses, gets quieter or keeps playing when another app starts, and whether it may interrupt others.
-- Boot animation: pick OnyxUI, Liquid or Light trace, or import your own bootanimation.zip.
-- Power menu: Soft restart, Download mode and Fastboot are added, and Medical info and Emergency are gone. Lockdown is off until you turn on Samsung's own "Show Lockdown option".
-- Gestures: three-finger screenshot, chop twice for the flashlight, Side key flashlight with the screen off, and brightness from the status bar. All are off by default.
-- Fingerprint unlock no longer waits for the light sensor, which kept the screen black for up to a second after the phone had slept.
-- Gaming mode also raises the touch sampling rate and turns on Samsung's Touch sensitivity.
-- Samsung's settings: Screen resolution lists only HD+ and FHD+ and works, and Allowed networks for apps can block an app completely.
-- Lock screen: the charging text shows power and battery temperature. Extra settings has finer media volume steps.
-- Kernel: Floppy 2.0.0 build #300. A camera sensor hang no longer crashes the phone, and a graphics power fix should stop System UI crashes.
-- Hiding: Play Integrity Fix, the keybox spoof and Hide My Applist are removed. Hiding developer options, USB debugging and custom ROM details from apps stays, in Extra settings.
-- This update is offered as a small incremental update for phones on 1.4, and as a full package.
+- Screen flicker: kernel Floppy 2.0.0 build #304 turns the display on only once the first picture is ready, which fixes the flicker on some unlocks.
+- Blur: choose moving blur, still blur or no blur. Strength and style now reach the quick panel too, and nothing here needs a phone restart. The screen blinks once when you switch to or from still blur, and open apps follow when you reopen them.
+- Hiding: one switch hides developer options and USB debugging from every installed app. It is on by default. Apps that need them, such as Shizuku, go in the new "Apps that can see them" list. Hiding custom ROM details now also works for apps that are already running.
+- Side + Volume up now goes through sound, vibrate and silent, each with its own buzz.
+- Gestures: chop twice recognises real chops and ignores walking, jogging and pocket use. The Side key flashlight no longer opens the power menu, a volume double press puts the volume back, and status bar brightness follows One UI's slider. The three-finger screenshot works the same at every screen resolution.
+- Charging details: a minus now shows that the battery is losing charge while plugged in. The numbers refresh every 5 seconds on the lock screen, and the battery icon stays in place in right-to-left languages.
+- Updater: downloads go on when you leave the app or turn the screen off, and can be cancelled and resumed. Updates must carry OnyxUI's signature, the battery is checked before installing, and the app never asks for root. It also has a light mode and easier release notes.
+- Power menu: Soft restart, Recovery, Download mode and Fastboot now ask for the unlock when "Lock network and security" is on, like Restart does. Your Lockdown choice is left alone.
+- Audio focus: its pages no longer crash, and your rules work from the first sound after a restart.
+- Core modes and per-app modes: your own screen settings come back correctly, your animation speed is never slowed down, and per-app modes work after every restart, in Secure Folder and in Dual Messenger.
+- Boot animation: an import can be cancelled until the last moment, and your old one is kept until the new one is ready.
+- Settings: search finds the OnyxUI pages, shortcuts open the Samsung pages OnyxUI improves, and turning off "Hide screen recording from apps" reaches apps that are already open.
+- Removed: the Wi-Fi ping stabilizer, which did nothing, and Deep sleep for cached apps, which is already in One UI's Developer options.
+- This update is offered as a small incremental update for phones on 1.5, and as a full package. Installing can take several minutes, even for the small one.
