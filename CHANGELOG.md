@@ -1,16 +1,15 @@
-## OnyxUI 1.6
+## OnyxUI 1.7
 
-- Screen flicker: kernel Floppy 2.0.0 build #304 turns the display on only once the first picture is ready, which fixes the flicker on some unlocks.
-- Blur: choose moving blur, still blur or no blur. Strength and style now reach the quick panel too, and nothing here needs a phone restart. The screen blinks once when you switch to or from still blur, and open apps follow when you reopen them.
-- Hiding: one switch hides developer options and USB debugging from every installed app. It is on by default. Apps that need them, such as Shizuku, go in the new "Apps that can see them" list. Hiding custom ROM details now also works for apps that are already running.
-- Side + Volume up now goes through sound, vibrate and silent, each with its own buzz.
-- Gestures: chop twice recognises real chops and ignores walking, jogging and pocket use. The Side key flashlight no longer opens the power menu, a volume double press puts the volume back, and status bar brightness follows One UI's slider. The three-finger screenshot works the same at every screen resolution.
-- Charging details: a minus now shows that the battery is losing charge while plugged in. The numbers refresh every 5 seconds on the lock screen, and the battery icon stays in place in right-to-left languages.
-- Updater: downloads go on when you leave the app or turn the screen off, and can be cancelled and resumed. Updates must carry OnyxUI's signature, the battery is checked before installing, and the app never asks for root. It also has a light mode and easier release notes.
-- Power menu: Soft restart, Recovery, Download mode and Fastboot now ask for the unlock when "Lock network and security" is on, like Restart does. Your Lockdown choice is left alone.
-- Audio focus: its pages no longer crash, and your rules work from the first sound after a restart.
-- Core modes and per-app modes: your own screen settings come back correctly, your animation speed is never slowed down, and per-app modes work after every restart, in Secure Folder and in Dual Messenger.
-- Boot animation: an import can be cancelled until the last moment, and your old one is kept until the new one is ready.
-- Settings: search finds the OnyxUI pages, shortcuts open the Samsung pages OnyxUI improves, and turning off "Hide screen recording from apps" reaches apps that are already open.
-- Removed: the Wi-Fi ping stabilizer, which did nothing, and Deep sleep for cached apps, which is already in One UI's Developer options.
-- This update is offered as a small incremental update for phones on 1.5, and as a full package. Installing can take several minutes, even for the small one.
+- Refresh rate: Adaptive now really switches between 60 and 120 Hz instead of staying at 120. It still holds 120 in dim light, where switching can flicker. Samsung's Motion smoothness page works again, and the 60 Hz limit of Power saving slows the screen itself.
+- Screenshot protection works again. Banking apps, private tabs and other protected screens can no longer be captured or shown in Recents, as on a stock Samsung phone. To capture them, turn on "Capture protected screens" in Extra settings, and use the new "Apps that stay protected" list for apps that should never be captured.
+- Blocking apps from the internet now also holds with a VPN. "Mobile data only" replaces "Mobile data preferred", and the app list has a search.
+- Audio focus: choose per app which other apps it may stop and which may stop it. An app's own sound can be lowered or silenced while another app keeps playing, for example a game while your music plays.
+- Overnight report: see how much battery the phone lost overnight and what used it. Event records keep a note of crashes, unexpected restarts and Wi-Fi turning off. Both stay on your phone.
+- Blur strength: eleven even steps, and the lightest ones are really light.
+- Galaxy AI: adds Creative Studio, Voice Recorder, pet support in Portrait Studio and Samsung's image service. Models that could crash the AI service while charging are gone.
+- Core modes: only Gaming and Battery remain. Smooth and the CPU settings did nothing useful. If you used Smooth, your own settings come back.
+- Side key: the flashlight hold is removed. Samsung's own double press can still open the flashlight, and Extra settings links to that page.
+- Reduce animations gives back the animation speed you had, and "Show Lockdown mode option" stays the way you set it.
+- Settings that restart System UI or the home screen now ask first.
+- Recents previews saved by an older version can still show protected apps until you open those apps again or clear Recents.
+- This update is offered as a full package. Installing can take several minutes.
