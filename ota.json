@@ -1,40 +1,40 @@
 {
   "name": "OnyxUI",
-  "version": "1.7",
-  "tag": "v1.7",
-  "zip": "OnyxUI-1.7-o1s.zip",
-  "size": 6626212928,
-  "changelog": "## OnyxUI 1.7\n\n- Refresh rate: Adaptive now really switches between 60 and 120 Hz instead of staying at 120. It still holds 120 in dim light, where switching can flicker. Samsung's Motion smoothness page works again, and the 60 Hz limit of Power saving slows the screen itself.\n- Screenshot protection works again. Banking apps, private tabs and other protected screens can no longer be captured or shown in Recents, as on a stock Samsung phone. To capture them, turn on \"Capture protected screens\" in Extra settings, and use the new \"Apps that stay protected\" list for apps that should never be captured.\n- Blocking apps from the internet now also holds with a VPN. \"Mobile data only\" replaces \"Mobile data preferred\", and the app list has a search.\n- Audio focus: choose per app which other apps it may stop and which may stop it. An app's own sound can be lowered or silenced while another app keeps playing, for example a game while your music plays.\n- Overnight report: see how much battery the phone lost overnight and what used it. Event records keep a note of crashes, unexpected restarts and Wi-Fi turning off. Both stay on your phone.\n- Blur strength: eleven even steps, and the lightest ones are really light.\n- Galaxy AI: adds Creative Studio, Voice Recorder, pet support in Portrait Studio and Samsung's image service. Models that could crash the AI service while charging are gone.\n- Core modes: only Gaming and Battery remain. Smooth and the CPU settings did nothing useful. If you used Smooth, your own settings come back.\n- Side key: the flashlight hold is removed. Samsung's own double press can still open the flashlight, and Extra settings links to that page.\n- Reduce animations gives back the animation speed you had, and \"Show Lockdown mode option\" stays the way you set it.\n- Settings that restart System UI or the home screen now ask first.\n- Recents previews saved by an older version can still show protected apps until you open those apps again or clear Recents.\n- This update is offered as a full package. Installing can take several minutes.\n",
-  "date": "2026-12-20",
+  "version": "1.7.1",
+  "tag": "v1.7.1",
+  "zip": "OnyxUI-1.7.1-o1s.zip",
+  "size": 6626233943,
+  "changelog": "## OnyxUI 1.7.1\n\n- Blur strength: the sliders work again.\n- \"Capture protected screens\" is now on by default, so banking apps and private tabs can be captured and shown in Recents. To protect them, turn it off in Extra settings, or add single apps under \"Apps that stay protected\".\n- Settings pages show one language.\n- Lockdown in the power menu follows Samsung's \"Show Lockdown mode option\" again.\n- New kernel: Floppy 2.0.0 build of 22 December (Linux 5.10.276). It includes a kernel fix for the 60 Hz display mode.\n- Boot animation: Samsung QMG files can be picked for the start, loop and shutdown animations and are used as they are.\n- Startup: no 5 second wait for a service the S21 does not have.\n- Single Take: smart cropping uses a model that works on the S21.\n- Google module updates are no longer rolled back when the sensor hub daemon keeps stopping. The rollback could also undo app permission changes.\n- Overnight report: compares the night with your usual one. Daytime rests are no longer reported as nights.\n- Audio focus: the call mute holds for games, changed rules apply at once, and a killed app no longer counts as playing.\n- Event records: fewer false restart records, no missing crash reports after a date change, and the cause of Wi-Fi turning off is kept at New Year.\n- Core modes: turning a mode off keeps settings you changed while it was on.\n- Volume keys: two quick presses during a call no longer skip a track.\n- App modes: no off and on when an app opens another of its screens.\n- Updater: no stuck wait after a wrong date or an offline check.\n- Settings search and About: removed entries and text that did not match.\n",
+  "date": "2026-12-25",
   "parts": [
     {
-      "name": "OnyxUI-1.7-o1s.zip.part001",
+      "name": "OnyxUI-1.7.1-o1s.zip.part001",
       "offset": 0,
       "size": 1992294400,
-      "sha256": "5d6fa2800e673bd69bee7ac32381b0adc094f103657031e67c21da4d72698873",
-      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.7/OnyxUI-1.7-o1s.zip.part001"
+      "sha256": "863f52bc1eb716828cc6e8f81974725e504f2926bba0722264d97360f80dd5a9",
+      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.7.1/OnyxUI-1.7.1-o1s.zip.part001"
     },
     {
-      "name": "OnyxUI-1.7-o1s.zip.part002",
+      "name": "OnyxUI-1.7.1-o1s.zip.part002",
       "offset": 1992294400,
       "size": 1992294400,
-      "sha256": "83668aedd647ec5a33be146a3c79f778c524a83336bad43c262fbf41f3d0b5da",
-      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.7/OnyxUI-1.7-o1s.zip.part002"
+      "sha256": "f2959218bd1dc1545eab4f4e60b9f4f3f853ae003f490db59762c368d42d4e08",
+      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.7.1/OnyxUI-1.7.1-o1s.zip.part002"
     },
     {
-      "name": "OnyxUI-1.7-o1s.zip.part003",
+      "name": "OnyxUI-1.7.1-o1s.zip.part003",
       "offset": 3984588800,
       "size": 1992294400,
-      "sha256": "b1908faea7e3bed755394d902ba2ef59d1c996264838057797074a8d746b2172",
-      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.7/OnyxUI-1.7-o1s.zip.part003"
+      "sha256": "ed682912a4112ea79de1692123f20a1daa325a4f541b183c163d29aa02624d6b",
+      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.7.1/OnyxUI-1.7.1-o1s.zip.part003"
     },
     {
-      "name": "OnyxUI-1.7-o1s.zip.part004",
+      "name": "OnyxUI-1.7.1-o1s.zip.part004",
       "offset": 5976883200,
-      "size": 649329728,
-      "sha256": "a5b5fca03f6de70c66008ced95f2db5f07e45825158ea161ac013848b64e841e",
-      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.7/OnyxUI-1.7-o1s.zip.part004"
+      "size": 649350743,
+      "sha256": "95aa6df3aec90e77e46c920b5f2a816c4457cbcc8b67943f09283a8d84241766",
+      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.7.1/OnyxUI-1.7.1-o1s.zip.part004"
     }
   ],
-  "sha256": "c0aeb485230bac5fdbc9292d6d0e0474d3a9d2d7847d5f118cafdd8cc87d3bff"
+  "sha256": "e321e4f3f707aa21b8703476db2322827a8957b11b4b16931e77a660efde17fc"
 }

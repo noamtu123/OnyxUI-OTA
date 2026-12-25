@@ -1,15 +1,19 @@
-## OnyxUI 1.7
+## OnyxUI 1.7.1
 
-- Refresh rate: Adaptive now really switches between 60 and 120 Hz instead of staying at 120. It still holds 120 in dim light, where switching can flicker. Samsung's Motion smoothness page works again, and the 60 Hz limit of Power saving slows the screen itself.
-- Screenshot protection works again. Banking apps, private tabs and other protected screens can no longer be captured or shown in Recents, as on a stock Samsung phone. To capture them, turn on "Capture protected screens" in Extra settings, and use the new "Apps that stay protected" list for apps that should never be captured.
-- Blocking apps from the internet now also holds with a VPN. "Mobile data only" replaces "Mobile data preferred", and the app list has a search.
-- Audio focus: choose per app which other apps it may stop and which may stop it. An app's own sound can be lowered or silenced while another app keeps playing, for example a game while your music plays.
-- Overnight report: see how much battery the phone lost overnight and what used it. Event records keep a note of crashes, unexpected restarts and Wi-Fi turning off. Both stay on your phone.
-- Blur strength: eleven even steps, and the lightest ones are really light.
-- Galaxy AI: adds Creative Studio, Voice Recorder, pet support in Portrait Studio and Samsung's image service. Models that could crash the AI service while charging are gone.
-- Core modes: only Gaming and Battery remain. Smooth and the CPU settings did nothing useful. If you used Smooth, your own settings come back.
-- Side key: the flashlight hold is removed. Samsung's own double press can still open the flashlight, and Extra settings links to that page.
-- Reduce animations gives back the animation speed you had, and "Show Lockdown mode option" stays the way you set it.
-- Settings that restart System UI or the home screen now ask first.
-- Recents previews saved by an older version can still show protected apps until you open those apps again or clear Recents.
-- This update is offered as a full package. Installing can take several minutes.
+- Blur strength: the sliders work again.
+- "Capture protected screens" is now on by default, so banking apps and private tabs can be captured and shown in Recents. To protect them, turn it off in Extra settings, or add single apps under "Apps that stay protected".
+- Settings pages show one language.
+- Lockdown in the power menu follows Samsung's "Show Lockdown mode option" again.
+- New kernel: Floppy 2.0.0 build of 22 December (Linux 5.10.276). It includes a kernel fix for the 60 Hz display mode.
+- Boot animation: Samsung QMG files can be picked for the start, loop and shutdown animations and are used as they are.
+- Startup: no 5 second wait for a service the S21 does not have.
+- Single Take: smart cropping uses a model that works on the S21.
+- Google module updates are no longer rolled back when the sensor hub daemon keeps stopping. The rollback could also undo app permission changes.
+- Overnight report: compares the night with your usual one. Daytime rests are no longer reported as nights.
+- Audio focus: the call mute holds for games, changed rules apply at once, and a killed app no longer counts as playing.
+- Event records: fewer false restart records, no missing crash reports after a date change, and the cause of Wi-Fi turning off is kept at New Year.
+- Core modes: turning a mode off keeps settings you changed while it was on.
+- Volume keys: two quick presses during a call no longer skip a track.
+- App modes: no off and on when an app opens another of its screens.
+- Updater: no stuck wait after a wrong date or an offline check.
+- Settings search and About: removed entries and text that did not match.
