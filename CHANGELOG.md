@@ -1,19 +1,33 @@
-## OnyxUI 1.7.1
+## OnyxUI 1.7.2
 
-- Blur strength: the sliders work again.
-- "Capture protected screens" is now on by default, so banking apps and private tabs can be captured and shown in Recents. To protect them, turn it off in Extra settings, or add single apps under "Apps that stay protected".
-- Settings pages show one language.
-- Lockdown in the power menu follows Samsung's "Show Lockdown mode option" again.
-- New kernel: Floppy 2.0.0 build of 22 December (Linux 5.10.276). It includes a kernel fix for the 60 Hz display mode.
-- Boot animation: Samsung QMG files can be picked for the start, loop and shutdown animations and are used as they are.
-- Startup: no 5 second wait for a service the S21 does not have.
-- Single Take: smart cropping uses a model that works on the S21.
-- Google module updates are no longer rolled back when the sensor hub daemon keeps stopping. The rollback could also undo app permission changes.
-- Overnight report: compares the night with your usual one. Daytime rests are no longer reported as nights.
-- Audio focus: the call mute holds for games, changed rules apply at once, and a killed app no longer counts as playing.
-- Event records: fewer false restart records, no missing crash reports after a date change, and the cause of Wi-Fi turning off is kept at New Year.
-- Core modes: turning a mode off keeps settings you changed while it was on.
-- Volume keys: two quick presses during a call no longer skip a track.
-- App modes: no off and on when an app opens another of its screens.
-- Updater: no stuck wait after a wrong date or an offline check.
-- Settings search and About: removed entries and text that did not match.
+The first version on a new base, and not yet proven in daily use. Before you install it:
+
+- Make a full backup in recovery, with EFS and data, and copy it to a computer.
+- Turn off all root modules, and know your screen lock PIN.
+- Do not wipe data. The first start can take up to 15 minutes.
+
+**New base**
+- Built directly from Samsung's own firmware: the system of the Galaxy S26+ and the hardware part of the Galaxy S21. Every change to it has a written source and reason.
+- Files of unknown origin are gone. Bluetooth, camera provider and sound files are Samsung's own now.
+- Samsung's own system sounds and emoji are back.
+
+**New**
+- Battery report, in place of the overnight report: nights, daytime rests and whole days, each compared with its own kind, with a chart, what keeps coming back and the trend over weeks. Nights from 1.7.1 stay.
+- Share report: choose the period, see the file before it leaves the phone. Names, phone numbers, accounts and Wi-Fi names are masked. Nothing is sent by itself.
+- Gallery can search photos with whole sentences, on the phone itself.
+- Games can run at up to 120 Hz.
+
+**Battery and speed**
+- Unused private DNS connections no longer keep waking the phone at night.
+- Apps and system start with code compiled ahead of time again. The first start after the update takes longer.
+- A Bluetooth input device, such as some fitness bands, no longer turns the screen on when it connects.
+- Fewer routine log messages, and no more error each time the blur behind the back arrow shows.
+- New kernel: Floppy 2.0.0 build of 26 December, with fixes for the sensor hub during sleep. KernelSU Next manager 3.4.2 (33776).
+
+**Fixed**
+- Heat and speed rules, Wi-Fi and hotspot values, touch edges and cover support are those of the S21.
+- The hotspot page no longer offers bands the S21 cannot use.
+- Crash of the AI service when two apps ask it at once.
+- Swiping the status bar for brightness follows right-to-left languages.
+- Event records say why the phone restarted, what made the lock screen slow and which app permissions were lost.
+- Monitor and About pages rewritten; a late reading no longer shows up after a page is reopened.

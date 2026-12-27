@@ -1,40 +1,40 @@
 {
   "name": "OnyxUI",
-  "version": "1.7.1",
-  "tag": "v1.7.1",
-  "zip": "OnyxUI-1.7.1-o1s.zip",
-  "size": 6626233943,
-  "changelog": "## OnyxUI 1.7.1\n\n- Blur strength: the sliders work again.\n- \"Capture protected screens\" is now on by default, so banking apps and private tabs can be captured and shown in Recents. To protect them, turn it off in Extra settings, or add single apps under \"Apps that stay protected\".\n- Settings pages show one language.\n- Lockdown in the power menu follows Samsung's \"Show Lockdown mode option\" again.\n- New kernel: Floppy 2.0.0 build of 22 December (Linux 5.10.276). It includes a kernel fix for the 60 Hz display mode.\n- Boot animation: Samsung QMG files can be picked for the start, loop and shutdown animations and are used as they are.\n- Startup: no 5 second wait for a service the S21 does not have.\n- Single Take: smart cropping uses a model that works on the S21.\n- Google module updates are no longer rolled back when the sensor hub daemon keeps stopping. The rollback could also undo app permission changes.\n- Overnight report: compares the night with your usual one. Daytime rests are no longer reported as nights.\n- Audio focus: the call mute holds for games, changed rules apply at once, and a killed app no longer counts as playing.\n- Event records: fewer false restart records, no missing crash reports after a date change, and the cause of Wi-Fi turning off is kept at New Year.\n- Core modes: turning a mode off keeps settings you changed while it was on.\n- Volume keys: two quick presses during a call no longer skip a track.\n- App modes: no off and on when an app opens another of its screens.\n- Updater: no stuck wait after a wrong date or an offline check.\n- Settings search and About: removed entries and text that did not match.\n",
-  "date": "2026-12-25",
+  "version": "1.7.2",
+  "tag": "v1.7.2",
+  "zip": "OnyxUI-1.7.2-o1s.zip",
+  "size": 6410787299,
+  "changelog": "## OnyxUI 1.7.2\n\nThe first version on a new base, and not yet proven in daily use. Before you install it:\n\n- Make a full backup in recovery, with EFS and data, and copy it to a computer.\n- Turn off all root modules, and know your screen lock PIN.\n- Do not wipe data. The first start can take up to 15 minutes.\n\n**New base**\n- Built directly from Samsung's own firmware: the system of the Galaxy S26+ and the hardware part of the Galaxy S21. Every change to it has a written source and reason.\n- Files of unknown origin are gone. Bluetooth, camera provider and sound files are Samsung's own now.\n- Samsung's own system sounds and emoji are back.\n\n**New**\n- Battery report, in place of the overnight report: nights, daytime rests and whole days, each compared with its own kind, with a chart, what keeps coming back and the trend over weeks. Nights from 1.7.1 stay.\n- Share report: choose the period, see the file before it leaves the phone. Names, phone numbers, accounts and Wi-Fi names are masked. Nothing is sent by itself.\n- Gallery can search photos with whole sentences, on the phone itself.\n- Games can run at up to 120 Hz.\n\n**Battery and speed**\n- Unused private DNS connections no longer keep waking the phone at night.\n- Apps and system start with code compiled ahead of time again. The first start after the update takes longer.\n- A Bluetooth input device, such as some fitness bands, no longer turns the screen on when it connects.\n- Fewer routine log messages, and no more error each time the blur behind the back arrow shows.\n- New kernel: Floppy 2.0.0 build of 26 December, with fixes for the sensor hub during sleep. KernelSU Next manager 3.4.2 (33776).\n\n**Fixed**\n- Heat and speed rules, Wi-Fi and hotspot values, touch edges and cover support are those of the S21.\n- The hotspot page no longer offers bands the S21 cannot use.\n- Crash of the AI service when two apps ask it at once.\n- Swiping the status bar for brightness follows right-to-left languages.\n- Event records say why the phone restarted, what made the lock screen slow and which app permissions were lost.\n- Monitor and About pages rewritten; a late reading no longer shows up after a page is reopened.\n",
+  "date": "2026-12-27",
   "parts": [
     {
-      "name": "OnyxUI-1.7.1-o1s.zip.part001",
+      "name": "OnyxUI-1.7.2-o1s.zip.part001",
       "offset": 0,
       "size": 1992294400,
-      "sha256": "863f52bc1eb716828cc6e8f81974725e504f2926bba0722264d97360f80dd5a9",
-      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.7.1/OnyxUI-1.7.1-o1s.zip.part001"
+      "sha256": "7e418be6d8bc75e7e1aabf85a0e6e9563a4f17706a444656d00686c7fb3a4c50",
+      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.7.2/OnyxUI-1.7.2-o1s.zip.part001"
     },
     {
-      "name": "OnyxUI-1.7.1-o1s.zip.part002",
+      "name": "OnyxUI-1.7.2-o1s.zip.part002",
       "offset": 1992294400,
       "size": 1992294400,
-      "sha256": "f2959218bd1dc1545eab4f4e60b9f4f3f853ae003f490db59762c368d42d4e08",
-      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.7.1/OnyxUI-1.7.1-o1s.zip.part002"
+      "sha256": "f302743379d3fbcffbdd598291bf754dc46345213b13513f1eecbe957551d0c0",
+      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.7.2/OnyxUI-1.7.2-o1s.zip.part002"
     },
     {
-      "name": "OnyxUI-1.7.1-o1s.zip.part003",
+      "name": "OnyxUI-1.7.2-o1s.zip.part003",
       "offset": 3984588800,
       "size": 1992294400,
-      "sha256": "ed682912a4112ea79de1692123f20a1daa325a4f541b183c163d29aa02624d6b",
-      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.7.1/OnyxUI-1.7.1-o1s.zip.part003"
+      "sha256": "af9c54bbefc8ed30fa0a38f22c161d2a03fade49070715900a8925b3a46b2b67",
+      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.7.2/OnyxUI-1.7.2-o1s.zip.part003"
     },
     {
-      "name": "OnyxUI-1.7.1-o1s.zip.part004",
+      "name": "OnyxUI-1.7.2-o1s.zip.part004",
       "offset": 5976883200,
-      "size": 649350743,
-      "sha256": "95aa6df3aec90e77e46c920b5f2a816c4457cbcc8b67943f09283a8d84241766",
-      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.7.1/OnyxUI-1.7.1-o1s.zip.part004"
+      "size": 433904099,
+      "sha256": "029c95db14a497c570365d630c2bab4d9060676a78d1f62cfc424957f09da288",
+      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.7.2/OnyxUI-1.7.2-o1s.zip.part004"
     }
   ],
-  "sha256": "e321e4f3f707aa21b8703476db2322827a8957b11b4b16931e77a660efde17fc"
+  "sha256": "fb43831a7535a9cb598db1d6c83c4207c405ea726ac818302f11736a04968410"
 }
