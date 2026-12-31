@@ -1,40 +1,40 @@
 {
   "name": "OnyxUI",
-  "version": "1.7.2",
-  "tag": "v1.7.2",
-  "zip": "OnyxUI-1.7.2-o1s.zip",
-  "size": 6410787299,
-  "changelog": "## OnyxUI 1.7.2\n\nThe first version on a new base, and not yet proven in daily use. Before you install it:\n\n- Make a full backup in recovery, with EFS and data, and copy it to a computer.\n- Turn off all root modules, and know your screen lock PIN.\n- Do not wipe data. The first start can take up to 15 minutes.\n\n**New base**\n- Built directly from Samsung's own firmware: the system of the Galaxy S26+ and the hardware part of the Galaxy S21. Every change to it has a written source and reason.\n- Files of unknown origin are gone. Bluetooth, camera provider and sound files are Samsung's own now.\n- Samsung's own system sounds and emoji are back.\n\n**New**\n- Battery report, in place of the overnight report: nights, daytime rests and whole days, each compared with its own kind, with a chart, what keeps coming back and the trend over weeks. Nights from 1.7.1 stay.\n- Share report: choose the period, see the file before it leaves the phone. Names, phone numbers, accounts and Wi-Fi names are masked. Nothing is sent by itself.\n- Gallery can search photos with whole sentences, on the phone itself.\n- Games can run at up to 120 Hz.\n\n**Battery and speed**\n- Unused private DNS connections no longer keep waking the phone at night.\n- Apps and system start with code compiled ahead of time again. The first start after the update takes longer.\n- A Bluetooth input device, such as some fitness bands, no longer turns the screen on when it connects.\n- Fewer routine log messages, and no more error each time the blur behind the back arrow shows.\n- New kernel: Floppy 2.0.0 build of 26 December, with fixes for the sensor hub during sleep. KernelSU Next manager 3.4.2 (33776).\n\n**Fixed**\n- Heat and speed rules, Wi-Fi and hotspot values, touch edges and cover support are those of the S21.\n- The hotspot page no longer offers bands the S21 cannot use.\n- Crash of the AI service when two apps ask it at once.\n- Swiping the status bar for brightness follows right-to-left languages.\n- Event records say why the phone restarted, what made the lock screen slow and which app permissions were lost.\n- Monitor and About pages rewritten; a late reading no longer shows up after a page is reopened.\n",
-  "date": "2026-12-27",
+  "version": "1.7.3",
+  "tag": "v1.7.3",
+  "zip": "OnyxUI-1.7.3-o1s.zip",
+  "size": 6406573492,
+  "changelog": "## OnyxUI 1.7.3\n\n**New**\n- Side + Volume up shows the sound mode you picked.\n- Back up and restore OnyxUI settings (Extra settings). A damaged or wrong file is refused and changes nothing.\n- Face down for Do not disturb: lay the phone on its screen to silence it, pick it up to end that. A schedule, or Do not disturb you turned on yourself, goes on. Off until you switch it on.\n- Battery information (About phone) shows health, cycle count, dates, current and full capacity, as far as the phone reports them.\n- Samsung's Power off lock: a locked phone can ask for your unlock before it is switched off. Off until you choose it.\n- Dual Messenger: a \"Show all apps\" switch, to make a second copy of apps other than chat apps.\n\n**Changed**\n- Battery report is one simple page: is your battery fine, what did last night use, and what is the likely cause.\n\n**Fixed**\n- Settings no longer carries old pages, switches and texts that nothing showed.\n- The phone prepares Android's own system code ahead of time, as Samsung does. 1.7.2 missed that step. The first start takes longer for it; apps may open a little faster.\n- An app you shared a report with could read the next report you shared on the same day. \"Include app names\" now stays off when the page is rebuilt.\n- A leftover \"High performance\" flag that did nothing is gone. The performance profiles stay as they were.\n\n**Removed**\n- Chop twice for flashlight.\n- Knox Guard, Samsung's app that lets a shop or carrier lock a phone that is not paid off. It asked Samsung about your phone; now neither the app nor its system service is there.\n\n**Before you go back to an older version:** it deletes every second copy of an app that is not a chat app, with all data in it. Save what you need from those copies first.\n\n**Not tried on a phone yet:** this whole version. It was checked on a computer only, so its first start is also its first test. Please look first at the start itself, Power off lock, Face down, backup and restore, Battery information, \"Show all apps\" and the new Battery report.\n\nUpdate over 1.7.2 without wiping. Make a backup in recovery first and keep the 1.7.2 ZIP on the phone as the way back.\n",
+  "date": "2026-12-31",
   "parts": [
     {
-      "name": "OnyxUI-1.7.2-o1s.zip.part001",
+      "name": "OnyxUI-1.7.3-o1s.zip.part001",
       "offset": 0,
       "size": 1992294400,
-      "sha256": "7e418be6d8bc75e7e1aabf85a0e6e9563a4f17706a444656d00686c7fb3a4c50",
-      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.7.2/OnyxUI-1.7.2-o1s.zip.part001"
+      "sha256": "d78106d4e2532e2b3eaeb81f07d4b9a7a7adb06c2b45f3d539a8c5629d179af7",
+      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.7.3/OnyxUI-1.7.3-o1s.zip.part001"
     },
     {
-      "name": "OnyxUI-1.7.2-o1s.zip.part002",
+      "name": "OnyxUI-1.7.3-o1s.zip.part002",
       "offset": 1992294400,
       "size": 1992294400,
-      "sha256": "f302743379d3fbcffbdd598291bf754dc46345213b13513f1eecbe957551d0c0",
-      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.7.2/OnyxUI-1.7.2-o1s.zip.part002"
+      "sha256": "26be215e951ada287564985afb337b1e16d4b1a9ef2203bed1bc0c78908e39dc",
+      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.7.3/OnyxUI-1.7.3-o1s.zip.part002"
     },
     {
-      "name": "OnyxUI-1.7.2-o1s.zip.part003",
+      "name": "OnyxUI-1.7.3-o1s.zip.part003",
       "offset": 3984588800,
       "size": 1992294400,
-      "sha256": "af9c54bbefc8ed30fa0a38f22c161d2a03fade49070715900a8925b3a46b2b67",
-      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.7.2/OnyxUI-1.7.2-o1s.zip.part003"
+      "sha256": "faa53c4dd3e9a3bd8a191d4254cc7124297c44e6346b764883c8ea4f54945878",
+      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.7.3/OnyxUI-1.7.3-o1s.zip.part003"
     },
     {
-      "name": "OnyxUI-1.7.2-o1s.zip.part004",
+      "name": "OnyxUI-1.7.3-o1s.zip.part004",
       "offset": 5976883200,
-      "size": 433904099,
-      "sha256": "029c95db14a497c570365d630c2bab4d9060676a78d1f62cfc424957f09da288",
-      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.7.2/OnyxUI-1.7.2-o1s.zip.part004"
+      "size": 429690292,
+      "sha256": "1c53416feffd1c442019d6531149665dfb94c725d3ccc39876b7f9b8d45a9fd2",
+      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.7.3/OnyxUI-1.7.3-o1s.zip.part004"
     }
   ],
-  "sha256": "fb43831a7535a9cb598db1d6c83c4207c405ea726ac818302f11736a04968410"
+  "sha256": "474736ecb8fddb253d1484446e677509512d9cf3a1445a0ba104b0713da72231"
 }
