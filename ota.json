@@ -1,40 +1,40 @@
 {
   "name": "OnyxUI",
-  "version": "1.7.3",
-  "tag": "v1.7.3",
-  "zip": "OnyxUI-1.7.3-o1s.zip",
-  "size": 6406573492,
-  "changelog": "## OnyxUI 1.7.3\n\n**New**\n- Side + Volume up shows the sound mode you picked.\n- Back up and restore OnyxUI settings (Extra settings). A damaged or wrong file is refused and changes nothing.\n- Face down for Do not disturb: lay the phone on its screen to silence it, pick it up to end that. A schedule, or Do not disturb you turned on yourself, goes on. Off until you switch it on.\n- Battery information (About phone) shows health, cycle count, dates, current and full capacity, as far as the phone reports them.\n- Samsung's Power off lock: a locked phone can ask for your unlock before it is switched off. Off until you choose it.\n- Dual Messenger: a \"Show all apps\" switch, to make a second copy of apps other than chat apps.\n\n**Changed**\n- Battery report is one simple page: is your battery fine, what did last night use, and what is the likely cause.\n\n**Fixed**\n- Settings no longer carries old pages, switches and texts that nothing showed.\n- The phone prepares Android's own system code ahead of time, as Samsung does. 1.7.2 missed that step. The first start takes longer for it; apps may open a little faster.\n- An app you shared a report with could read the next report you shared on the same day. \"Include app names\" now stays off when the page is rebuilt.\n- A leftover \"High performance\" flag that did nothing is gone. The performance profiles stay as they were.\n\n**Removed**\n- Chop twice for flashlight.\n- Knox Guard, Samsung's app that lets a shop or carrier lock a phone that is not paid off. It asked Samsung about your phone; now neither the app nor its system service is there.\n\n**Before you go back to an older version:** it deletes every second copy of an app that is not a chat app, with all data in it. Save what you need from those copies first.\n\n**Not tried on a phone yet:** this whole version. It was checked on a computer only, so its first start is also its first test. Please look first at the start itself, Power off lock, Face down, backup and restore, Battery information, \"Show all apps\" and the new Battery report.\n\nUpdate over 1.7.2 without wiping. Make a backup in recovery first and keep the 1.7.2 ZIP on the phone as the way back.\n",
-  "date": "2026-12-31",
+  "version": "1.7.4",
+  "tag": "v1.7.4",
+  "zip": "OnyxUI-1.7.4-o1s.zip",
+  "size": 6406807642,
+  "changelog": "## OnyxUI 1.7.4\n\n**New**\n- Camera pill (Interface): music, timers, calls, casting and recordings sit around the camera instead of in the status bar chip. It also shows the flashlight, sound mode, Do not disturb, charging, low battery, earbuds, downloads, and Claude and ChatGPT while they work. Tap it for a card with buttons, hold it to open the app, and open a full player from the music card. You choose what it shows. A notification leaves the panel only while the pill offers all its buttons. Off until you switch it on.\n- Unlock wave (Interface): a short wave bends the screen after unlocking. Off until you switch it on.\n- Quick panel motion (Interface): buttons, sliders and the player follow your finger with a light bounce. Off until you switch it on.\n- Pure black dark mode (Interface): black instead of dark grey in Settings, the quick panel, some notifications and system windows. Off until you switch it on.\n- Panic PIN (Extra settings): a second PIN that erases the whole phone from the lock screen. Off until you set it up, with a rehearsal that erases nothing. It does not erase an eSIM, the cloud or backups on a computer.\n\n**Changed**\n- Battery information (About phone) is now the one battery page: original and real capacity, health, charge cycles, live current with its power in watts, and the Battery report. The row Battery in OnyxUI settings opens it and replaces the rows Battery and Battery report.\n- OnyxUI's texts inside Samsung's pages, such as Battery information, the Battery report, Allowed networks, Dual Messenger and the power menu, follow the phone's language.\n- Backup and restore moved from Extra settings to the main OnyxUI settings page.\n- Face down for Do not disturb now says what it does: your Do not disturb settings decide what still gets through.\n\n**Fixed**\n- A factory reset now also erases the phone when OrangeFox or TWRP is installed. Before, it only opened the recovery and all files stayed.\n- Restoring OnyxUI settings applies them at once. You are asked to restart only when something needs it, and it is named.\n- Notifications with an app's own layout are blurred like the others and stay readable.\n- The power menu says so when the recovery does not start, instead of doing nothing.\n\n**Removed**\n- The event recorder and its Event records page. The Battery report keeps its records.\n- The link to Screen resolution under Display and sound. Samsung's own page in Display works as before.\n\n**Tried on a phone with 1.7.3:** the start, Face down, the sound mode message, Power off lock, backup and restore, and Battery information.\n\n**Not tried on a phone yet:** everything listed above. The camera pill, the unlock wave and the quick panel motion were only built and checked on a computer; if one of them fails, it switches itself off. The factory reset fix and the Panic PIN come from reading the code of Android and of the recovery; no phone has been erased with them. Do not rely on either before you have tried it, and try it only with a full backup on a computer.\n",
+  "date": "2027-01-01",
   "parts": [
     {
-      "name": "OnyxUI-1.7.3-o1s.zip.part001",
+      "name": "OnyxUI-1.7.4-o1s.zip.part001",
       "offset": 0,
       "size": 1992294400,
-      "sha256": "d78106d4e2532e2b3eaeb81f07d4b9a7a7adb06c2b45f3d539a8c5629d179af7",
-      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.7.3/OnyxUI-1.7.3-o1s.zip.part001"
+      "sha256": "e181b1581bb1d0fc6531a9bd986d760709cf56084e57ecd4a42741faa65e7e45",
+      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.7.4/OnyxUI-1.7.4-o1s.zip.part001"
     },
     {
-      "name": "OnyxUI-1.7.3-o1s.zip.part002",
+      "name": "OnyxUI-1.7.4-o1s.zip.part002",
       "offset": 1992294400,
       "size": 1992294400,
-      "sha256": "26be215e951ada287564985afb337b1e16d4b1a9ef2203bed1bc0c78908e39dc",
-      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.7.3/OnyxUI-1.7.3-o1s.zip.part002"
+      "sha256": "63f994fe4a9721c18c45d60a01f488a228c464f258eb8093d9ba0896228c4ebd",
+      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.7.4/OnyxUI-1.7.4-o1s.zip.part002"
     },
     {
-      "name": "OnyxUI-1.7.3-o1s.zip.part003",
+      "name": "OnyxUI-1.7.4-o1s.zip.part003",
       "offset": 3984588800,
       "size": 1992294400,
-      "sha256": "faa53c4dd3e9a3bd8a191d4254cc7124297c44e6346b764883c8ea4f54945878",
-      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.7.3/OnyxUI-1.7.3-o1s.zip.part003"
+      "sha256": "e17ab0e902843b2da49e25b607fd14aca4944a18f472a34ff55917614e498bec",
+      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.7.4/OnyxUI-1.7.4-o1s.zip.part003"
     },
     {
-      "name": "OnyxUI-1.7.3-o1s.zip.part004",
+      "name": "OnyxUI-1.7.4-o1s.zip.part004",
       "offset": 5976883200,
-      "size": 429690292,
-      "sha256": "1c53416feffd1c442019d6531149665dfb94c725d3ccc39876b7f9b8d45a9fd2",
-      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.7.3/OnyxUI-1.7.3-o1s.zip.part004"
+      "size": 429924442,
+      "sha256": "3c3624fa7a6e72b9f4d07624fbfca2130e34090c48836d543a7b85e75bfc0a29",
+      "url": "https://github.com/noamtu123/OnyxUI-OTA/releases/download/v1.7.4/OnyxUI-1.7.4-o1s.zip.part004"
     }
   ],
-  "sha256": "474736ecb8fddb253d1484446e677509512d9cf3a1445a0ba104b0713da72231"
+  "sha256": "d418d9636ae1896de8348e0dd9bb674061213b08e921aafcc661a5852b70ea4a"
 }
